@@ -24,6 +24,8 @@ meter gives the unit a meter from 1/4 to 16/4 or from 1/8 to 16/8. You choose it
 
 The tape draws its grid, and the jump keys go by it, only while the tempo is not set to free: that is the unit's own rule. The full guide, with what each grid setting shows in each meter, is [docs/meter.md](docs/meter.md).
 
+[manual.md](manual.md) has the steps card by card; the install page shows it beside the pack.
+
 ## Status
 
 Tried on a unit on 2026-11-25: OS 1.7.3, open-field 0.19 (base 37); it also starts on open-field 0.21 (base 39). The tests were run by remote control over USB: keys and knobs sent as MIDI, the unit's log, its USB audio, and a webcam on the screen. The metronome's click is not in the unit's USB audio, so the clicks were heard through a microphone, and there is no recording here.
@@ -72,6 +74,10 @@ It needs open-field 0.12 or later and no other pack; there is nothing else to co
 | `source/meter_countin.s` | The count-in's two routines |
 | `source/meter_card.s` | Made from `recipe.json` by open-field's `tools/pack_build.py`: the pack's card |
 | `docs/meter.md` | The full guide |
+| [`manual.md`](manual.md) | The how-to-use manual, card by card, which the install page shows beside the pack |
+| `changes.json` | The notes of the published version, which the install page shows |
+| `picture.png` | The tile picture the install page shows for the pack |
+| `pictures/` | The pictures the manual uses |
 | `media/` | Two photos of the unit's screen |
 | `LICENSE` | MIT |
 

@@ -1,0 +1,8 @@
+{"changes": [
+  {"version": 4, "date": "2026-11-25", "items": [
+    "Hold shift and press help to set a meter from 1/4 to 16/4 or 1/8 to 16/8: blue is the top number, ochre the bottom.",
+    "An x/8 meter clicks on eighth notes. Turn orange to the left for quarter notes. Press grey for 4/4.",
+    "The count-in is one bar of the meter. With COUNT IN on in the settings, press shift + record: the tape then records until stop.",
+    "The tape's bar lines, grid, snap and jumps follow the meter, which is kept with the tape."
+  ]}
+]}
